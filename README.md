@@ -1,32 +1,32 @@
-# 👋 Hola, soy Alfredo David Ramírez Ramírez
+# 👋 Hi, I'm Alfredo David Ramírez Ramírez
 
-💻 **Ingeniero en Comunicaciones y Electrónica** con experiencia en desarrollo de software, inteligencia artificial, electrónica, sistemas embebidos y análisis de datos.
+💻 **Communications and Electronics Engineer** with experience in software development, artificial intelligence, embedded systems, electronics, and data analysis.
 
-Me apasiona desarrollar soluciones tecnológicas que integren software, hardware e IA, creando aplicaciones eficientes, escalables y orientadas a resolver problemas reales.
-
----
-
-# 🚀 Sobre mí
-
-Soy un desarrollador con formación multidisciplinaria que combina ingeniería, programación y documentación técnica. He trabajado en proyectos de desarrollo de software, ciencia de datos, automatización y electrónica, siempre buscando aprender nuevas tecnologías y mejorar continuamente mis habilidades.
-
-Actualmente me interesa especializarme en:
-
-- Inteligencia Artificial
-- Ciencia de Datos
-- Desarrollo Full Stack
-- Sistemas Embebidos
-- Automatización
+I am passionate about building innovative technology solutions that combine software, hardware, and AI to create efficient, scalable, and impactful applications that solve real-world problems.
 
 ---
 
-# 🛠 Tecnologías
+# 🚀 About Me
 
-## 🐍 Lenguajes de programación
+I'm a multidisciplinary software developer with a background in engineering, programming, and technical documentation. Throughout my career, I've worked on projects involving software development, data science, automation, and embedded systems while continuously learning new technologies and improving my technical skills.
 
-Lenguajes utilizados en desarrollo de software, automatización y sistemas embebidos.
+I'm currently focused on specializing in:
 
-**Tecnologías**
+- 🤖 Artificial Intelligence
+- 📊 Data Science
+- 🌐 Full Stack Development
+- 🔌 Embedded Systems
+- ⚙️ Automation
+
+---
+
+# 🛠 Technologies
+
+## 🐍 Programming Languages
+
+Programming languages I use for software development, automation, and embedded systems.
+
+**Technologies**
 
 - Python
 - C
@@ -40,11 +40,11 @@ Lenguajes utilizados en desarrollo de software, automatización y sistemas embeb
 
 ---
 
-## ⚙️ Frameworks y herramientas
+## ⚙️ Frameworks & Tools
 
-Herramientas utilizadas para desarrollar aplicaciones de escritorio, web y sistemas electrónicos.
+Development tools and environments used for desktop applications, web development, and embedded systems.
 
-**Tecnologías**
+**Technologies**
 
 - Git
 - Visual Studio
@@ -53,51 +53,51 @@ Herramientas utilizadas para desarrollar aplicaciones de escritorio, web y siste
 - Arduino IDE
 - MPLAB
 - Code Composer Studio
-- APIs REST
+- REST APIs
 
 ---
 
-## 🤖 Inteligencia Artificial
+## 🤖 Artificial Intelligence
 
-Experiencia desarrollando soluciones basadas en IA para automatización y procesamiento de información.
+Experience developing AI-powered solutions for automation, data processing, and intelligent systems.
 
-**Áreas**
+**Areas of Expertise**
 
 - Machine Learning
-- Automatización
-- Integración de IA
-- Desarrollo de herramientas inteligentes
+- Process Automation
+- AI Integration
+- Intelligent Software Development
 
 ---
 
-## 📊 Ciencia de Datos
+## 📊 Data Science
 
-Conocimientos en análisis, procesamiento y visualización de datos.
+Knowledge in data analysis, processing, and visualization to support data-driven decision making.
 
-**Tecnologías**
+**Technologies**
 
 - Python
 - SQL
-- Oracle
-- Análisis de datos
+- Oracle Database
+- Data Analysis
 
 ---
 
-# 💼 Experiencia Profesional
+# 💼 Professional Experience
 
 ## 💻 Tech Land Global
 
-**Developer & Data Science**
+**Software Developer & Data Science**
 **2025 – 2026**
 
-### Actividades
+### Responsibilities
 
-- Desarrollo de software.
-- Implementación de soluciones de ciencia de datos.
-- Optimización de procesos.
-- Desarrollo de nuevas funcionalidades.
+- Developed software solutions.
+- Implemented data science applications.
+- Optimized internal processes.
+- Designed and implemented new system features.
 
-**Tecnologías**
+**Technologies**
 
 - Python
 - SQL
@@ -105,17 +105,17 @@ Conocimientos en análisis, procesamiento y visualización de datos.
 
 ---
 
-## 💻 Desarrollador Multiplataforma
+## 💻 Multiplatform Software Developer
 
 **2024 – 2025**
 
-### Actividades
+### Responsibilities
 
-- Desarrollo de aplicaciones multiplataforma.
-- Optimización y mantenimiento de código.
-- Implementación de mejoras.
+- Developed cross-platform applications.
+- Optimized and maintained existing codebases.
+- Implemented software improvements and enhancements.
 
-**Tecnologías**
+**Technologies**
 
 - Java
 - JavaScript
@@ -129,14 +129,14 @@ Conocimientos en análisis, procesamiento y visualización de datos.
 **Software Developer**
 **2022 – 2023**
 
-### Actividades
+### Responsibilities
 
-- Desarrollo de nuevas funcionalidades.
-- Refactorización de código.
-- Corrección de errores.
-- Soporte de aplicaciones.
+- Developed new software features.
+- Refactored existing code.
+- Fixed bugs and improved application stability.
+- Provided software maintenance and technical support.
 
-**Tecnologías**
+**Technologies**
 
 - Java
 - Git
@@ -145,164 +145,164 @@ Conocimientos en análisis, procesamiento y visualización de datos.
 
 ## 🏥 MerkH
 
-**Analista Técnico**
+**Technical Analyst**
 **2018 – 2019**
 
-### Actividades
+### Responsibilities
 
-- Gestión de transcripciones médicas.
-- Documentación técnica.
-- Administración de información.
+- Managed medical transcription processes.
+- Created and maintained technical documentation.
+- Organized and managed technical information.
 
-**Tecnologías**
+**Technologies**
 
-- Office
-- Documentación Técnica
+- Microsoft Office
+- Technical Documentation
 
 ---
 
-# 📂 Proyectos
+# 📂 Featured Projects
 
-## 🤖 Proyecto de Inteligencia Artificial
+## 🤖 Artificial Intelligence Project
 
-Sistema enfocado en automatizar procesos mediante modelos de IA y procesamiento de datos.
+An AI-based system designed to automate processes through machine learning and intelligent data processing.
 
-**Tecnologías**
+**Technologies**
 
 - Python
 - Machine Learning
-- APIs
+- REST APIs
 
-**Repositorio**
+**Repository**
 
-Próximamente...
+Coming Soon...
 
 ---
 
-## 🌐 Desarrollo Web
+## 🌐 Web Development
 
-Aplicaciones web enfocadas en rendimiento, escalabilidad y buenas prácticas.
+Modern web applications focused on performance, scalability, and clean architecture.
 
-**Tecnologías**
+**Technologies**
 
 - HTML
 - CSS
 - JavaScript
-- Oracle
+- Oracle Database
 
-**Repositorio**
+**Repository**
 
-Próximamente...
+Coming Soon...
 
 ---
 
-## 📊 Ciencia de Datos
+## 📊 Data Science
 
-Análisis y procesamiento de datos para generar información útil para la toma de decisiones.
+Data analysis and processing projects designed to generate insights and support business decision-making.
 
-**Tecnologías**
+**Technologies**
 
 - Python
 - SQL
-- Oracle
+- Oracle Database
 
-**Repositorio**
+**Repository**
 
-Próximamente...
+Coming Soon...
 
 ---
 
-## 🔌 Sistemas Embebidos
+## 🔌 Embedded Systems
 
-Desarrollo de aplicaciones para microcontroladores y dispositivos electrónicos.
+Embedded software development for microcontrollers and electronic devices.
 
-**Tecnologías**
+**Technologies**
 
 - Arduino
-- PIC
+- PIC Microcontrollers
 - C
 - C++
 - Assembly
 
-**Repositorio**
+**Repository**
 
-Próximamente...
-
----
-
-# 🎓 Educación
-
-## 🎓 Instituto Politécnico Nacional
-
-**Ingeniería en Comunicaciones y Electrónica**
-
-Especialización en electrónica, programación, telecomunicaciones y desarrollo tecnológico.
+Coming Soon...
 
 ---
 
-## 📚 Universidad Nacional Autónoma de México
+# 🎓 Education
 
-**Licenciatura en Literatura**
+## 🎓 National Polytechnic Institute (IPN)
 
-Formación enfocada en comunicación, análisis y redacción profesional.
+**Bachelor's Degree in Communications and Electronics Engineering**
+
+Focused on electronics, telecommunications, programming, and technology development.
 
 ---
 
-# 📜 Certificaciones
+## 📚 National Autonomous University of Mexico (UNAM)
+
+**Bachelor's Degree in Literature**
+
+Specialized in communication, analytical thinking, and professional writing.
+
+---
+
+# 📜 Certifications
 
 ## ☁️ Google
 
-Google IT Support
+- Google IT Support Professional Certificate
 
 ---
 
 ## 🤖 Oracle
 
-Oracle Artificial Intelligence
+- Oracle Artificial Intelligence Certification
 
 ---
 
 ## 💻 Huawei
 
-Cursos y certificaciones técnicas.
+- Technical Training and Professional Certifications
 
 ---
 
-## 📚 Programación
+## 📚 Programming
 
-Diversos cursos de programación y desarrollo de software.
-
----
-
-# 🌎 Idiomas
-
-## 🇲🇽 Español
-
-Nativo
+- Programming and Software Development Courses
 
 ---
 
-## 🇺🇸 Inglés
+# 🌎 Languages
 
-Nivel B2
+## 🇲🇽 Spanish
 
----
-
-## 🇫🇷 Francés
-
-Nivel A1
+Native
 
 ---
 
-# 📫 Contacto
+## 🇺🇸 English
 
-📧 **Correo**
+B2 
 
-alfred8123@gmail.com
+---
 
-📱 **Teléfono**
+## 🇫🇷 French
 
-+52 5574297626
+A1 – Beginner
+
+---
+
+# 📫 Contact
+
+📧 **Email**
+
+**alfred8123@gmail.com**
+
+📱 **Phone**
+
+**+52 55 7429 7626**
 
 💼 **LinkedIn**
 
@@ -311,3 +311,5 @@ https://www.linkedin.com/in/david-ramirez-ramirez-63021a208/
 🐙 **GitHub**
 
 https://github.com/Caser5798
+
+---
