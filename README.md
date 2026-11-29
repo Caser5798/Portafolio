@@ -163,70 +163,63 @@ Knowledge in data analysis, processing, and visualization to support data-driven
 
 # 📂 Featured Projects
 
-## 🤖 Artificial Intelligence Project
+These summaries describe private projects and research prototypes.
 
-An AI-based system designed to automate processes through machine learning and intelligent data processing.
+## IRIS | Mexican Sign Language Recognition
 
-**Technologies**
+**Thesis project · Windows desktop prototype**
 
-- Python
-- Machine Learning
-- REST APIs
+Built a webcam-based recognizer for fingerspelling and selected gestures in Mexican Sign Language (LSM). The prototype handles static hand poses and motion sequences, builds on-screen text, and can read it aloud. Confirmed corrections can be used to train and evaluate a candidate model before it replaces the active version.
 
-**Repository**
+**Stack** · Python, OpenCV, MediaPipe, scikit-learn, Tkinter
 
-Coming Soon...
+## IRIS Integrated | Motion Capture for a Unity Avatar
 
----
+**Windows integration prototype**
 
-## 🌐 Web Development
+Developed a camera pipeline that tracks body pose, hands, and facial movements for a Unity humanoid avatar. A C# launcher coordinates the capture, recognition, and avatar components so they can run from a single desktop entry point.
 
-Modern web applications focused on performance, scalability, and clean architecture.
+**Stack** · Python, C#, Unity, OpenCV, MediaPipe
 
-**Technologies**
+## IRIS Facial | Local Face Verification and Depth Mapping
 
-- HTML
-- CSS
-- JavaScript
-- Oracle Database
+**Computer vision prototype · Windows desktop**
 
-**Repository**
+Designed a guided enrollment flow with frontal and side views. The app aligns the face for one-to-one verification with OpenCV SFace and combines the 478 estimated facial references across the three views to build a 10,000-point XYZ surface. It displays a relative depth map and stores the profile encrypted on the device. Verification opens a demonstration session within the app.
 
-Coming Soon...
+**Stack** · Python, OpenCV SFace, MediaPipe, NumPy, Tkinter, Windows DPAPI
 
----
+## IRIS | Capture and Dataset Pipeline
 
-## 📊 Data Science
+**Research tooling · Computer vision and data preparation**
 
-Data analysis and processing projects designed to generate insights and support business decision-making.
+Built capture and preparation tools for 13,193 still images and 1,620 motion clips with accompanying structured metadata. The pipeline records landmarks, joint angles, timing, and capture quality indicators to support review, preprocessing, and repeatable training experiments.
 
-**Technologies**
+**Stack** · Python, OpenCV, MediaPipe, NumPy
 
-- Python
-- SQL
-- Oracle Database
+## Camera-Based Hand Gesture Controller
 
-**Repository**
+**Interaction experiment**
 
-Coming Soon...
+Built a webcam prototype that calibrates finger movement, estimates joint angles, and detects a closed fist. A radial interface shows the current selection and responds to hand gestures. Temporal filtering helps stabilize the input.
 
----
+**Stack** · Python, OpenCV, MediaPipe, NumPy
 
-## 🔌 Embedded Systems
+## Food Image Classification
 
-Embedded software development for microcontrollers and electronic devices.
+**Academic computer vision project**
 
-**Technologies**
+Trained and evaluated image classifiers for three food categories using separate training and test datasets. Experimented with convolutional networks, ResNet50 transfer learning, and regularization.
 
-- Arduino
-- PIC Microcontrollers
-- C
-- C++
-- Assembly
+**Stack** · Python, TensorFlow, Keras, ResNet50
 
-**Repository**
+## LINA | Desktop Interface Prototype
 
-Coming Soon...
+**UI experiment**
+
+Built a PySide6 desktop shell with a frameless window, a custom title bar, and reusable window controls.
+
+**Stack** · Python, PySide6, Qt
 
 ---
 
