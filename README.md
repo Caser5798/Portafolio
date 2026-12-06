@@ -165,7 +165,20 @@ Knowledge in data analysis, processing, and visualization to support data-driven
 
 These summaries describe private projects and research prototypes.
 
-## IRIS | Mexican Sign Language Recognition
+## IRIS Applications
+
+- [**IRIS Espacio**](docs/mobile.md#iris-espacio) · Scan rooms, objects and stationary subjects into 3D point clouds. A live coverage guide shows which areas have been captured and where another view would help.
+- [**IRIS Audio**](docs/mobile.md#iris-audio) · Share playable media audio from one phone with up to eight phones on the same Wi-Fi network, including the host.
+- [**IRIS Enlace**](docs/mobile.md#iris-enlace) · Send files and contacts in person by tapping two compatible phones together to start a transfer.
+- [**IRIS Walkie**](docs/mobile.md#iris-walkie) · Use Android phones as push-to-talk radios on the same local Wi-Fi network, even when the network has no internet access.
+- [**IRIS Escritorio**](docs/desktop.md#iris-escritorio) · Use a webcam and right-hand gestures to move the cursor, click, drag and scroll across the desktop.
+- [**IRIS Diapositivas**](docs/desktop.md#iris-diapositivas) · Move between PowerPoint slides with an open-hand swipe and use an extended index finger as a laser pointer.
+
+[Explore the full project portfolio](docs/index.md)
+
+## Research and Prototypes
+
+### IRIS | Mexican Sign Language Recognition
 
 **Thesis project · Windows desktop prototype**
 
@@ -173,7 +186,7 @@ Built a webcam-based recognizer for fingerspelling and selected gestures in Mexi
 
 **Stack** · Python, OpenCV, MediaPipe, scikit-learn, Tkinter
 
-## IRIS Integrated | Motion Capture for a Unity Avatar
+### IRIS Integrated | Motion Capture for a Unity Avatar
 
 **Windows integration prototype**
 
@@ -181,7 +194,7 @@ Developed a camera pipeline that tracks body pose, hands, and facial movements f
 
 **Stack** · Python, C#, Unity, OpenCV, MediaPipe
 
-## IRIS Facial | Local Face Verification and Depth Mapping
+### IRIS Facial | Local Face Verification and Depth Mapping
 
 **Computer vision prototype · Windows desktop**
 
@@ -189,7 +202,7 @@ Designed a guided enrollment flow with frontal and side views. The app aligns th
 
 **Stack** · Python, OpenCV SFace, MediaPipe, NumPy, Tkinter, Windows DPAPI
 
-## IRIS | Capture and Dataset Pipeline
+### IRIS | Capture and Dataset Pipeline
 
 **Research tooling · Computer vision and data preparation**
 
@@ -197,7 +210,7 @@ Built capture and preparation tools for 13,193 still images and 1,620 motion cli
 
 **Stack** · Python, OpenCV, MediaPipe, NumPy
 
-## Camera-Based Hand Gesture Controller
+### Camera-Based Hand Gesture Controller
 
 **Interaction experiment**
 
@@ -205,7 +218,7 @@ Built a webcam prototype that calibrates finger movement, estimates joint angles
 
 **Stack** · Python, OpenCV, MediaPipe, NumPy
 
-## Food Image Classification
+### Food Image Classification
 
 **Academic computer vision project**
 
@@ -213,7 +226,7 @@ Trained and evaluated image classifiers for three food categories using separate
 
 **Stack** · Python, TensorFlow, Keras, ResNet50
 
-## LINA | Desktop Interface Prototype
+### LINA | Desktop Interface Prototype
 
 **UI experiment**
 
