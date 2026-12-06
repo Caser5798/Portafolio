@@ -174,7 +174,7 @@ These summaries describe private projects and research prototypes.
 - [**IRIS Escritorio**](docs/desktop.md#iris-escritorio) · Use a webcam and right-hand gestures to move the cursor, click, drag and scroll across the desktop.
 - [**IRIS Diapositivas**](docs/desktop.md#iris-diapositivas) · Move between PowerPoint slides with an open-hand swipe and use an extended index finger as a laser pointer.
 
-[Explore the full project portfolio](docs/index.md)
+[Explore the full project portfolio on GitHub Pages](https://caser5798.github.io/Portafolio/)
 
 ## Research and Prototypes
 
